@@ -1,0 +1,31 @@
+DASHBOARD PROFESIONAL - SERIES DE TIEMPO
+========================================
+
+CONTENIDO
+- app.py: interfaz Streamlit mejorada.
+- datos_historicos.csv: serie histórica mensual.
+- pronosticos_futuros.csv: pronóstico ARIMA de 12 meses.
+- metricas_modelos.csv: métricas RMSE y MAE de los modelos.
+- Archivos PNG: gráficos generados durante las fases de análisis en R.
+- Fase_1.R ... Fase_4.R: scripts del procedimiento original.
+- bitacora.md: registro de desarrollo.
+- requirements.txt: dependencias de Python.
+
+INSTALACIÓN Y EJECUCIÓN
+1. Descomprime Series_de_Tiempo_Profesional.zip.
+2. Abre una terminal dentro de la carpeta Series_de_Tiempo.
+3. Instala dependencias:
+
+   pip install -r requirements.txt
+
+4. Ejecuta el dashboard:
+
+   streamlit run app.py
+
+IMPORTANTE
+Mantén app.py, los tres archivos CSV, bitacora.md y las imágenes PNG en la misma
+carpeta. La aplicación utiliza rutas relativas a la ubicación de app.py.
+
+El CSV histórico no incluye coordenadas ni localidad. Antes de presentar los
+resultados como representativos de todo Bolivia, documenta el punto geográfico
+exacto consultado en Open-Meteo (ERA5).
